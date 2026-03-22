@@ -1,0 +1,16 @@
+{
+  "name": "LifeSaver AI",
+  "short_name": "LifeSaver",
+  "description": "AI-powered Emergency Health Awareness System",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0a0f1a",
+  "theme_color": "#0a0f1a",
+  "icons": [
+    {
+      "src": "/favicon.ico",
+      "sizes": "64x64",
+      "type": "image/x-icon"
+    }
+  ]
+}

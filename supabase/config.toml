@@ -1,0 +1,7 @@
+project_id = "tdjkgrbnxhiqvxpjcbmf"
+
+[functions.analyze-symptoms]
+verify_jwt = false
+
+[functions.health-chat]
+verify_jwt = false
